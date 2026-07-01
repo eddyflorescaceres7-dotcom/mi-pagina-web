@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curso de Cuentos de Terror</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.95)),
+    url('https://images.unsplash.com/photo-1509248961158-e54f6934749c?q=80&w=1200');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    max-width:750px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#ff0000;
+    text-shadow:0 0 25px red;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#ddd;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:18px 40px;
+    background:#ff0000;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+    box-shadow:0 0 20px red;
+    cursor:pointer;
+}
+
+.btn:hover{
+    transform:scale(1.07);
+    background:#cc0000;
+}
+
+.seccion{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+h2{
+    text-align:center;
+    color:#ff0000;
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#121212;
+    border-radius:15px;
+    padding:25px;
+    border:1px solid #222;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 15px rgba(255,0,0,0.4);
+}
+
+.card h3{
+    color:#ff2f2f;
+    margin-bottom:10px;
+}
+
+.precio{
+    background:#0d0d0d;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.precio h2{
+    color:white;
+}
+
+.valor{
+    font-size:70px;
+    color:#00ff66;
+    margin:25px 0;
+    font-weight:bold;
+    text-shadow:0 0 20px #00ff66;
+}
+
+.texto-precio{
+    font-size:20px;
+    color:#ccc;
+    margin-bottom:30px;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:25px;
+    color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>Curso Online de Cuentos de Terror</h1>
+
+<p>
+Aprende a crear historias oscuras,
+aterradoras y llenas de suspenso
+que atraparán a cualquier lector.
+</p>
+
+<button class="btn" onclick="abrirCurso()">
+COMPRAR AHORA
+</button>
+
+</div>
+
+</header>
+
+<section class="seccion">
+
+<h2>20 Beneficios del Curso</h2>
+
+<div class="grid">
+
+<div class="card"><h3>1</h3><p>Aprenderás a crear suspenso real.</p></div>
+
+<div class="card"><h3>2</h3><p>Dominarás el terror psicológico.</p></div>
+
+<div class="card"><h3>3</h3><p>Crearás finales impactantes.</p></div>
+
+<div class="card"><h3>4</h3><p>Mejorarás tu creatividad.</p></div>
+
+<div class="card"><h3>5</h3><p>Aprenderás storytelling moderno.</p></div>
+
+<div class="card"><h3>6</h3><p>Escribirás relatos más intensos.</p></div>
+
+<div class="card"><h3>7</h3><p>Crearás personajes memorables.</p></div>
+
+<div class="card"><h3>8</h3><p>Aprenderás técnicas de tensión.</p></div>
+
+<div class="card"><h3>9</h3><p>Mejorarás tu redacción.</p></div>
+
+<div class="card"><h3>10</h3><p>Aprenderás estructura narrativa.</p></div>
+
+<div class="card"><h3>11</h3><p>Crearás historias virales.</p></div>
+
+<div class="card"><h3>12</h3><p>Aprenderás a mantener el misterio.</p></div>
+
+<div class="card"><h3>13</h3><p>Dominarás escenarios oscuros.</p></div>
+
+<div class="card"><h3>14</h3><p>Aprenderás diálogos más fuertes.</p></div>
+
+<div class="card"><h3>15</h3><p>Acceso inmediato al curso.</p></div>
+
+<div class="card"><h3>16</h3><p>Clases fáciles y prácticas.</p></div>
+
+<div class="card"><h3>17</h3><p>Podrás publicar tus historias.</p></div>
+
+<div class="card"><h3>18</h3><p>Inspiración constante.</p></div>
+
+<div class="card"><h3>19</h3><p>Aprenderás paso a paso.</p></div>
+
+<div class="card"><h3>20</h3><p>Certificado al finalizar.</p></div>
+
+</div>
+
+</section>
+
+<section class="precio">
+
+<h2>Empieza Hoy Mismo</h2>
+
+<div class="valor">14,00 €</div>
+
+<div class="texto-precio">
+Precio oficial del producto en Hotmart
+</div>
+
+<button class="btn" onclick="abrirCurso()">
+QUIERO APRENDER TERROR
+</button>
+
+</section>
+
+<section class="seccion" style="text-align:center;">
+
+<h2>Convierte Tu Imaginación En Historias Oscuras</h2>
+
+<p style="font-size:22px; color:#ccc; margin-bottom:35px;">
+Miles de lectores aman el terror.
+Ahora puedes aprender a escribir
+relatos que provoquen miedo real.
+</p>
+
+<button class="btn" onclick="abrirCurso()">
+COMPRAR CURSO
+</button>
+
+</section>
+
+<footer>
+© 2026 Curso Online de Cuentos de Terror
+</footer>
+
+<script>
+
+function abrirCurso(){
+
+window.open(
+"https://go.hotmart.com/C106551824Y",
+"_blank"
+);
+
+}
+
+</script>
+
+</body>
+</html>
